@@ -8,8 +8,11 @@ A buildless, Korean-first directory of public GitHub repositories, with six feat
 
 1. Edit `catalog/projects-curated.json` for titles, summaries, categories, featured order, and live links.
 2. Update the public metadata snapshot in `catalog/meta-public.json` when adding repositories. Include public repositories only.
-3. Run `python build_catalog.py` (Python 3, standard library only).
-4. Commit the generated `index.html` and `projects.json`, along with any source changes. The generator also writes `catalog/profile-README.md` as a draft for the separate `hwangsi/hwangsi` profile repository; it does not push to that repository.
+3. Edit `catalog/activity.json` for the "최근 활동" section (talks, awards, notable public updates) and its `asof` snapshot date. Public, owner-approved items only.
+4. Run `python build_catalog.py` (Python 3, standard library only).
+5. Commit the generated `index.html` and `projects.json`, along with any source changes. The generator also writes `catalog/profile-README.md` as a draft for the separate `hwangsi/hwangsi` profile repository; it does not push to that repository.
+
+`project-overview.html` and `project-overview-en.html` are standalone pages edited by hand; their recent-activity strip repeats `catalog/activity.json` (`ko` / `en`) and their commit chart embeds a snapshot of public default-branch commits.
 
 Metadata and counts are a snapshot, not an automatic live sync. Refresh the snapshot date and counts when changing the inventory.
 
