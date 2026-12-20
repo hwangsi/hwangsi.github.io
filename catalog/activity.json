@@ -1,0 +1,45 @@
+{
+  "asof": "2026-12-20",
+  "items": [
+    {
+      "date": "2026.12.19",
+      "tag": {"ko": "수상", "en": "Award"},
+      "title": {"ko": "Ralphthon 2위 (Excellence Award)", "en": "2nd Place (Excellence Award) at the Ralphthon"},
+      "body": {
+        "ko": "이대서울병원(Ewha Womans University Seoul Hospital)이 주최한 Ralphthon에 Team RND(Radiologist · Nurse · Developer)로 Sujung Lee, RN과 함께 참가해, JKMS 형식의 원고까지 만들어 내는 자율 연구 파이프라인으로 2위에 올랐습니다.",
+        "en": "Team RND (Radiologist, Nurse, Developer), with Sujung Lee, RN, took 2nd Place at the Ralphthon hosted by Ewha Womans University Seoul Hospital, with an autonomous research pipeline that produces a JKMS-format manuscript."
+      }
+    },
+    {
+      "date": "2026.11.21–22",
+      "tag": {"ko": "학회 발표", "en": "Invited talk"},
+      "title": {"ko": "HKCRASM2026 초청 연자 · 라운드테이블 패널", "en": "Invited speaker and round-table panelist, HKCRASM2026"},
+      "body": {
+        "ko": "Hong Kong College of Radiologists 제34차 연례 학술대회(HKCRASM2026)에서 ‘Vibe Coding and Agentic AI as a Radiologist’를 주제로 초청 강연을 하고 라운드테이블 패널로 참여했습니다. 한국–홍콩 인터벤션 합동 세션에는 대한영상의학회(KSR) 대표로 참석했습니다.",
+        "en": "Gave the invited talk “Vibe Coding and Agentic AI as a Radiologist” and joined the round-table panel at the 34th Annual Scientific Meeting of the Hong Kong College of Radiologists, and attended the Korea–Hong Kong intervention joint session as KSR national delegate."
+      }
+    },
+    {
+      "date": "2026.11–12",
+      "tag": {"ko": "공개 저장소", "en": "Public repositories"},
+      "title": {"ko": "전립선 MRI 판독 도구 · Researcher Knowledge Graph 업데이트", "en": "Updates to the prostate MRI reporting tool and Researcher Knowledge Graph"},
+      "body": {
+        "ko": "전립선 MRI 구조화 판독 도구에 whole gland 선택과 세션 한정 저장을 추가했고, Researcher Knowledge Graph의 3D 타임라인을 Publication Explorer로 바꿨습니다.",
+        "en": "Added a whole gland option and session-only storage to the prostate MRI structured reporting tool, and replaced the 3D timeline in Researcher Knowledge Graph with the Publication Explorer."
+      },
+      "links": [
+        {"label": "PIRADSreport", "url": "https://github.com/hwangsi/PIRADSreport"},
+        {"label": "researcher-kg", "url": "https://github.com/hwangsi/researcher-kg"}
+      ]
+    },
+    {
+      "date": "2026",
+      "tag": {"ko": "작업 환경", "en": "Working setup"},
+      "title": {"ko": "Orca · Hermes 멀티 디바이스 에이전트 환경", "en": "Multi-device agentic setup with Orca and Hermes"},
+      "body": {
+        "ko": "여러 기기에 걸쳐 Orca와 Hermes 에이전트를 함께 운용하면서 개발과 업무 자동화를 진행하고 있습니다.",
+        "en": "Development and workflow automation now run across several devices with Orca and Hermes agents working together."
+      }
+    }
+  ]
+}
