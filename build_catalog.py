@@ -28,7 +28,7 @@ def code_art():
     return '<svg viewBox="0 0 200 115" fill="none" aria-hidden="true"><rect x="25" y="12" width="150" height="88" rx="4" stroke="currentColor" stroke-width="2"/><path d="M25 32h150M36 23h4m5 0h4m5 0h4M93 46l-17 15 17 15m23-30 17 15-17 15m-9-34-9 39M42 87h38m7 0h22" stroke="currentColor" stroke-width="2"/><circle cx="151" cy="76" r="17" fill="#14377d"/><path d="m143 76 5 5 11-12" stroke="white" stroke-width="2"/></svg>'
 
 def feature(p):
-    preview = f'<img class="{"demo" if p["name"] == "dicom-viewer" else ""}" src="{esc(p["image"])}" alt="{esc(p["title"])}의 실제 실행 화면" loading="lazy" width="700" height="400">' if p.get('image') else code_art()
+    preview = f'<img class="{"demo" if p["name"] == "hwangviewer" else ""}" src="{esc(p["image"])}" alt="{esc(p["title"])}의 실제 실행 화면" loading="lazy" width="700" height="400">' if p.get('image') else code_art()
     label = '실제 실행 화면' if p.get('image') else 'PI-RADS v2.1 · 단일 HTML'
     live = link(p['live'], '실행하기 ↗') if p.get('live') else link(p['source'] + '#readme', '사용 방법 ↗')
     return f'<article class="feature"><div class="preview">{preview}<span class="preview-label">{label}</span></div><div class="feature-content"><div class="kicker">{esc(p["categoryLabel"])} / {p["featured"]:02}</div><h3>{esc(p["title"])}</h3><p>{esc(p["summary"])}</p><div class="feature-links">{live}{link(p["source"], "소스 보기 ↗")}</div></div></article>'
