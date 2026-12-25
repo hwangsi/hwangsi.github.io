@@ -1,17 +1,17 @@
 [
   {
-    "name": "dicom-viewer",
+    "name": "hwangviewer",
     "title": "HwangViewer",
     "category": "imaging",
     "summary": "강의 자료 제작을 위한 DICOM 뷰어. 다중 패널, 영상 정렬과 확대, 화면 캡처·클립보드 복사를 지원합니다.",
     "stack": "Python · PyQt6",
     "format": "Windows 앱",
     "featured": 1,
-    "image": "https://raw.githubusercontent.com/hwangsi/dicom-viewer/main/assets/pic1.gif",
+    "image": "https://raw.githubusercontent.com/hwangsi/hwangviewer/main/assets/pic1.gif",
     "fork": false,
     "upstream": null,
     "updated": "2026-12-15",
-    "source": "https://github.com/hwangsi/dicom-viewer",
+    "source": "https://github.com/hwangsi/hwangviewer",
     "categoryLabel": "영상의학·임상"
   },
   {
