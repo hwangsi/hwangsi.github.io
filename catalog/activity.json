@@ -1,6 +1,18 @@
 {
-  "asof": "2026-12-20",
+  "asof": "2026-12-26",
   "items": [
+    {
+      "date": "2026.12.25–26",
+      "tag": {"ko": "공개 저장소", "en": "Public repositories"},
+      "title": {"ko": "HwangViewer v4.3–v4.7 릴리스", "en": "HwangViewer v4.3–v4.7 released"},
+      "body": {
+        "ko": "DICOM 뷰어 HwangViewer에 스터디 라이브러리와 스터디 탭(v4.3), 컬렉션(v4.4), 익명화 사본(v4.5), 연구·교육 컬렉션(v4.6), DICOMDIR·NIfTI 검사 내보내기와 저장된 필터(v4.7)를 추가했습니다.",
+        "en": "Added a study library and study tabs (v4.3), collections (v4.4), de-identified copies (v4.5), research and teaching collections (v4.6), and study export to DICOMDIR or NIfTI with saved filters (v4.7) to the HwangViewer DICOM viewer."
+      },
+      "links": [
+        {"label": "hwangviewer", "url": "https://github.com/hwangsi/hwangviewer/releases"}
+      ]
+    },
     {
       "date": "2026.12.19",
       "tag": {"ko": "수상", "en": "Award"},

@@ -3,14 +3,14 @@
     "name": "hwangviewer",
     "title": "HwangViewer",
     "category": "imaging",
-    "summary": "강의 자료 제작을 위한 DICOM 뷰어. 다중 패널, 영상 정렬과 확대, 화면 캡처·클립보드 복사를 지원합니다.",
+    "summary": "강의 자료 제작을 위한 Windows DICOM 뷰어. 다중 패널과 화면 캡처·클립보드 복사에 더해 스터디 라이브러리, 컬렉션, 익명화 사본, DICOMDIR·NIfTI 내보내기를 지원합니다.",
     "stack": "Python · PyQt6",
     "format": "Windows 앱",
     "featured": 1,
     "image": "https://raw.githubusercontent.com/hwangsi/hwangviewer/main/assets/pic1.gif",
     "fork": false,
     "upstream": null,
-    "updated": "2026-12-15",
+    "updated": "2026-12-26",
     "source": "https://github.com/hwangsi/hwangviewer",
     "categoryLabel": "영상의학·임상"
   },
@@ -322,7 +322,7 @@
     "format": "프로필",
     "fork": false,
     "upstream": null,
-    "updated": "2026-11-01",
+    "updated": "2026-12-26",
     "source": "https://github.com/hwangsi/hwangsi",
     "categoryLabel": "프로필·사이트"
   },
@@ -336,7 +336,7 @@
     "live": "https://hwangsi.github.io/",
     "fork": false,
     "upstream": null,
-    "updated": "2026-11-02",
+    "updated": "2026-12-26",
     "source": "https://github.com/hwangsi/hwangsi.github.io",
     "categoryLabel": "프로필·사이트"
   }
